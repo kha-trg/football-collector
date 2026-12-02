@@ -1,4 +1,4 @@
-Ngày chạy thực tế: 01/12/2026 | Khung: 09:00 01/12 → 09:00 02/12 (giờ VN)
+Ngày chạy thực tế: 03/12/2026 | Khung: 09:00 02/12 → 09:00 03/12 (giờ VN)
 
 
 (<4 trận — Boss nhắn thẳng tên trận nếu cần phân tích)
